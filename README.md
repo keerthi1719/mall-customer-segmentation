@@ -1,4 +1,7 @@
-# Mall Customer Segmentation
+=======
+GitHub README content
+
+> > > > > > > origin/main# Mall Customer Segmentation
 
 A machine learning project that groups mall customers into five segments using **K-Means clustering**. The Streamlit application accepts a customer's gender, age, annual income, and spending score, then predicts the cluster to which the customer belongs.
 
@@ -94,4 +97,10 @@ The model is serialized with Joblib/pickle. For reliable deployment, use a sciki
 ## Notes
 
 - Cluster numbers are labels, not rankings. For example, Cluster 4 is not inherently better than Cluster 1.
-- K-Means is an unsupervised algorithm. The cluster output represents similarity in the feature space, not a verified customer category.
+- # K-Means is an unsupervised algorithm. The cluster output represents similarity in the feature space, not a verified customer category.
+
+# mall-customer-segmentation
+
+Mall Customer Segmentation using K-Means Clustering and Machine Learning. An interactive Streamlit application that predicts customer segments based on gender, age, annual income, and spending score, helping businesses understand customer behaviour and purchasing patterns.
+
+> > > > > > > 362fbdb44f3fb0ccfa3960a411fbd736a459e1e8
