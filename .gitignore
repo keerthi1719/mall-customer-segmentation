@@ -1,33 +1,28 @@
-# Python environments
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
 
+# Virtual environments
 .venv/
 venv/
 env/
-
-# Python cache
-
-**pycache**/
-\*.py[cod]
+ENV/
 
 # Jupyter
-
 .ipynb_checkpoints/
 
-# Node
+# Local environment and secrets
+.env
+.env.*
+!.env.example
 
-node_modules/
-
-# IDE
-
+# IDE / OS
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
 
-# Secrets
-
-.env
-.streamlit/secrets.toml
-
-# Temporary files
-
-_.log
-_.tmp
+# Logs and temporary files
+*.log
+*.tmp
