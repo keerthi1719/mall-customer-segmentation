@@ -5,7 +5,14 @@ import joblib
 
 st.set_page_config(page_title="best_clustering_model.pkl", page_icon="🏬", layout="wide")
 
-loaded = joblib.load(r"kmeans\kmeans_model.pkl")
+import joblib
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+
+MODEL_PATH = BASE_DIR / "kmeans_model.pkl"
+
+loaded = joblib.load(MODEL_PATH)
 model = loaded["KMeans"]
 
 st.title("Mall Customer Segmentation")
